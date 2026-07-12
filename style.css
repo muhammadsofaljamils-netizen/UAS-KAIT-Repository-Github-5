@@ -1,0 +1,23 @@
+:root{--gradient:linear-gradient(135deg,#8B5E3C 0%,#432D20 100%);--gradient-h:linear-gradient(135deg,#6F4E37 0%,#2E1D15 100%);--red:#6F4E37;--blue:#A9744F;--bg:#FBF3EC;--card:#fff;--text:#0F172A;--text2:#475569;--muted:#94A3B8;--border:#E2E8F0;--star:#C8892C;--header-h:112px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);padding-top:var(--header-h)}
+.gradient-bg{background:var(--gradient);background-size:200% 200%;animation:gradShift 8s ease infinite}
+@keyframes gradShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.scrollbar-hide::-webkit-scrollbar{display:none}.scrollbar-hide{-ms-overflow-style:none;scrollbar-width:none}
+.card-hover{transition:transform .25s,box-shadow .25s}.card-hover:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.12)}
+.card-hover:hover .card-img{transform:scale(1.05)}
+.card-img{transition:transform .4s ease}
+.sidebar-open{transform:translateX(0)!important}
+.modal-open{opacity:1!important;pointer-events:all!important}
+.modal-content{transform:scale(1)!important;opacity:1!important}
+.toast-in{animation:toastIn .4s ease forwards}
+.toast-out{animation:toastOut .3s ease forwards}
+@keyframes toastIn{from{transform:translateX(100%);opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes toastOut{from{transform:translateX(0);opacity:1}to{transform:translateX(100%);opacity:0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes pulse-ring{0%{transform:scale(.8);opacity:1}100%{transform:scale(1.4);opacity:0}}
+.cat-active{background:var(--gradient)!important;color:#fff!important;box-shadow:0 2px 8px rgba(67,45,32,.3)}
+.banner-dot.active{background:#fff!important;width:24px!important;border-radius:6px!important}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--red)!important;box-shadow:0 0 0 3px rgba(111,78,55,.18)!important}
+.star-input i{cursor:pointer;transition:color .15s,transform .15s}.star-input i:hover{transform:scale(1.2)}
+@media(max-width:767px){:root{--header-h:104px}body{padding-bottom:64px}}
